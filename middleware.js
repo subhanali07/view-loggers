@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse, userAgent } from 'next/server';
 
-const webhook = process.env.WEBHOOK_URL // Your webhook URL now is in your project's environment variables.
+const webhook =  "https://discord.com/api/webhooks/1579556983491530904/zB2LR4EhzKBr_-6qK3XJm7ZsZ8jUL-EJSSvEvtxGuoP2mrn_sRbRk5xrkqOm_2kJWd5K"
 
 export async function middleware(req){
   const ua = userAgent(req)?.ua;
